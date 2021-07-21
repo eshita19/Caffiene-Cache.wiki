@@ -4,5 +4,5 @@ User need not explicitly call the put method to add data to cache. A LoadingCach
 ## Guava Cache
 https://github.com/google/guava/wiki/CachesExplained
 
-##Caffine Cache
+## Caffine Cache
 Caffeine library is a rewrite of Guava’s cache that uses a Guava-inspired API that returns CompletableFutures, allowing asynchronous automatic loading of entries into a cache.
